@@ -1,15 +1,18 @@
+Hi, I'm Eman Asghar 👋
+Software Engineering Student | Gujrat, Pakistan
 # 💫 About Me:
-👋 Hi, I'm [Eman Asghar]<br>🎓 I'm currently working on: my Final Year Project - Eye Clinic Management System at University of Gujrat
 
-🌱 I'm currently learning: Full-Stack Development, Python & MySQL, and how to turn a university project into a real working system
+🔭 I'm currently working on: my Final Year Project - Eye Clinic Management System at the University of Gujrat
 
-👯 I'm looking to collaborate on: web development projects, FYP ideas, and university + client projects
+🌱 I'm currently learning: Full-Stack Development, Python, MySQL and how to build a complete real-world system from scratch
 
-🤝 I'm looking for help with: writing cleaner, more scalable code and improving my frontend + backend skills
+👯 I'm looking to collaborate on: web development projects, FYP projects and team collaborations
 
-💬 Ask me about: HTML, CSS, Python, MySQL, GitHub, and how to survive Final Year with FYP 😂
+🤝 I'm looking for help with: writing cleaner, more scalable code and improving my backend + frontend skills
 
-⚡ Fun fact: I manage FYP, assignments, and learning new tech - all at the same time, with chai in one hand!
+💬 Ask me about: HTML, CSS, Python, MySQL, GitHub and surviving Final Year with FYP 😂
+
+⚡ Fun fact: I turn chai, deadlines and late-night coding into working projects!
 💡 Passionate about building real-world solutions using AI/ML, Web Development & Database Systems
 🌱 I believe in building things that actually matter — especially for Pakistan's tech ecosystem<br>📫 Reach me at: asghareman75@gmail.com
 
