@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I'm [Eman Asghar]<br>🎓 🔭 I'm currently working on: my Final Year Project - Eye Clinic Management System at University of Gujrat
+👋 Hi, I'm [Eman Asghar]<br>🎓 I'm currently working on: my Final Year Project - Eye Clinic Management System at University of Gujrat
 
 🌱 I'm currently learning: Full-Stack Development, Python & MySQL, and how to turn a university project into a real working system
 
@@ -10,7 +10,8 @@
 💬 Ask me about: HTML, CSS, Python, MySQL, GitHub, and how to survive Final Year with FYP 😂
 
 ⚡ Fun fact: I manage FYP, assignments, and learning new tech - all at the same time, with chai in one hand!
-💡 Passionate about building real-world solutions using AI/ML, Web Development & Database Systems<br>🛠️ Tech Stack:<br>Python JavaScript HTML/CSS C/C++ MySQL Git<br>🤖 Learning: Machine Learning Deep Learning FastAPI React<br>🌱 I believe in building things that actually matter — especially for Pakistan's tech ecosystem<br>📫 Reach me at: asghareman75@gmail.com
+💡 Passionate about building real-world solutions using AI/ML, Web Development & Database Systems
+🌱 I believe in building things that actually matter — especially for Pakistan's tech ecosystem<br>📫 Reach me at: asghareman75@gmail.com
 
 
 # 💻 Tech Stack:
